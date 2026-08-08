@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Beautiful Memories ❤️</title>
+
+<link rel="stylesheet" href="slideshow.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- Sparkles -->
+<div id="stars"></div>
+
+<!-- Music Button -->
+<button id="musicBtn">
+🎵
+</button>
+
+<!-- Main Container -->
+
+<div class="container">
+
+    <!-- Title -->
+
+    <h1 class="title">
+        Our Beautiful Memories ❤️
+    </h1>
+
+    <p class="subtitle">
+        Every picture has a beautiful story...
+    </p>
+
+    <!-- Memory Card -->
+
+    <div class="memory-card">
+
+        <!-- Photo Counter -->
+
+        <div class="counter">
+
+            <span id="current">
+                1
+            </span>
+
+            /
+
+            <span id="total">
+                10
+            </span>
+
+        </div>
+
+        <!-- Golden Photo Frame -->
+
+        <div class="photo-frame">
+
+            <img
+            id="slideImage"
+            src="image/pic5.jpeg"
+            alt="Memory">
+
+        </div>
+
+        <!-- Love Quote -->
+
+        <div class="quote-box">
+
+            <p id="quote">
+
+                Every memory with you
+                is my favorite treasure ❤️
+
+            </p>
+
+        </div>
+
+        <!-- Progress -->
+
+        <div class="progress">
+
+            <div
+            class="progress-bar"
+            id="progressBar">
+
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+
+            <button
+            class="nav"
+            onclick="previousSlide()">
+
+                ◀ Previous
+
+            </button>
+
+            <button
+            class="nav"
+            onclick="nextSlide()">
+
+                Next ▶
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Puzzle Unlock -->
+
+<div class="unlock-box">
+
+<h2>
+🎉 Memories Complete
+</h2>
+
+<p>
+
+You have unlocked
+the next surprise ❤️
+
+</p>
+
+<button
+id="unlockBtn"
+onclick="goPuzzle()">
+
+🧩 Play Puzzle Game
+
+</button>
+
+</div>
+
+<!-- Background Music -->
+
+<audio
+id="bgMusic"
+loop>
+
+<source
+src="music/bg-music.mp4.mp4" 
+type="audio/mp4">
+
+</audio>
+
+<script src="slideshow.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1315 @@
+/* =========================================================
+   PHOTO SLIDESHOW - PART 2A-1
+   Premium Purple Theme
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    color:#fff;
+
+    background:
+    linear-gradient(rgba(22,0,45,.75),
+    rgba(8,0,25,.85)),
+    url("image/pic6.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+}
+
+
+/* Background Overlay */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:
+
+radial-gradient(circle at top,
+rgba(255,255,255,.12),
+transparent 60%);
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+
+/* Main Container */
+
+.container{
+
+width:92%;
+
+max-width:1100px;
+
+margin:60px auto;
+
+padding:35px;
+
+border-radius:30px;
+
+background:
+
+rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+-webkit-backdrop-filter:blur(15px);
+
+border:
+
+1px solid rgba(255,255,255,.15);
+
+box-shadow:
+
+0 15px 50px rgba(0,0,0,.45);
+
+animation:fadeContainer 1.5s ease;
+
+}
+
+
+
+/* Fade Animation */
+
+@keyframes fadeContainer{
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0);
+
+}
+
+}
+
+
+
+/* Title */
+
+.title{
+
+font-size:52px;
+
+font-family:'Great Vibes',cursive;
+
+color:#fff;
+
+text-align:center;
+
+margin-bottom:10px;
+
+text-shadow:
+
+0 0 10px #ff99ff,
+0 0 25px #ff33ff,
+0 0 45px #c026ff;
+
+animation:titleGlow 2s infinite alternate;
+
+}
+
+
+
+/* Glow */
+
+@keyframes titleGlow{
+
+from{
+
+text-shadow:
+
+0 0 10px #ff99ff;
+
+}
+
+to{
+
+text-shadow:
+
+0 0 35px #ff00ff,
+0 0 60px #b026ff;
+
+}
+
+}
+
+
+
+/* Subtitle */
+
+.subtitle{
+
+text-align:center;
+
+font-size:19px;
+
+color:#f3d9ff;
+
+margin-bottom:35px;
+
+letter-spacing:1px;
+
+font-weight:300;
+
+}
+
+
+
+/* Memory Card */
+
+.memory-card{
+
+width:100%;
+
+padding:35px;
+
+border-radius:25px;
+
+background:
+
+rgba(255,255,255,.06);
+
+border:
+
+1px solid rgba(255,255,255,.12);
+
+box-shadow:
+
+0 10px 40px rgba(0,0,0,.35);
+
+backdrop-filter:blur(8px);
+
+transition:.5s;
+
+}
+
+
+
+/* Hover Effect */
+
+.memory-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+
+0 20px 60px rgba(255,0,255,.25);
+
+}
+
+
+
+/* Counter */
+
+.counter{
+
+text-align:right;
+
+font-size:18px;
+
+font-weight:600;
+
+color:#ffe7ff;
+
+margin-bottom:25px;
+
+}
+
+
+
+/* Music Button */
+
+#musicBtn{
+
+position:fixed;
+
+top:25px;
+
+right:25px;
+
+width:60px;
+
+height:60px;
+
+border:none;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:24px;
+
+background:
+
+linear-gradient(45deg,
+#ff4dd2,
+#7b2cff);
+
+color:#fff;
+
+box-shadow:
+
+0 0 20px rgba(255,0,255,.6);
+
+transition:.4s;
+
+z-index:999;
+
+}
+
+
+
+#musicBtn:hover{
+
+transform:scale(1.1) rotate(15deg);
+
+box-shadow:
+
+0 0 35px #ff33ff;
+
+}
+/* =========================================================
+   PHOTO SLIDESHOW - PART 2A-2
+   Golden Photo Frame + Quote Design
+========================================================= */
+
+
+/* Photo Frame */
+
+.photo-frame{
+
+    width:380px;
+
+    height:380px;
+
+    margin:0 auto;
+
+    padding:12px;
+
+    border-radius:30px;
+
+    background:
+
+    linear-gradient(
+    45deg,
+    #ffd700,
+    #fff4a3,
+    #ffb700,
+    #ffd700
+    );
+
+
+    box-shadow:
+
+    0 0 20px gold,
+    0 0 50px rgba(255,215,0,.6);
+
+    position:relative;
+
+    overflow:hidden;
+
+    animation:
+
+    frameGlow 3s infinite alternate;
+
+}
+
+
+
+/* Moving Golden Border */
+
+.photo-frame::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-50%;
+
+    background:
+
+    linear-gradient(
+    45deg,
+    transparent,
+    rgba(255,255,255,.8),
+    transparent
+    );
+
+
+    animation:
+
+    shine 4s infinite;
+
+}
+
+
+
+/* Shine Animation */
+
+@keyframes shine{
+
+
+from{
+
+transform:
+
+rotate(0deg)
+translateX(-50%);
+
+}
+
+
+to{
+
+transform:
+
+rotate(360deg)
+translateX(50%);
+
+}
+
+
+}
+
+
+
+
+.photo-frame img{
+
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+border-radius:22px;
+
+
+position:relative;
+
+z-index:2;
+
+
+animation:
+
+photoZoom 6s infinite alternate;
+
+
+}
+
+
+
+/* Photo Slow Zoom */
+
+@keyframes photoZoom{
+
+
+from{
+
+transform:scale(1);
+
+}
+
+
+to{
+
+transform:scale(1.08);
+
+}
+
+
+}
+
+
+
+/* Frame Glow */
+
+@keyframes frameGlow{
+
+
+from{
+
+box-shadow:
+
+0 0 20px gold;
+
+}
+
+
+to{
+
+box-shadow:
+
+0 0 60px #ffea00;
+
+}
+
+
+}
+
+
+
+/* Quote Box */
+
+
+.quote-box{
+
+
+margin:35px auto 20px;
+
+
+max-width:600px;
+
+
+padding:25px;
+
+
+border-radius:25px;
+
+
+background:
+
+rgba(255,255,255,.12);
+
+
+border:
+
+1px solid rgba(255,255,255,.25);
+
+
+
+backdrop-filter:
+
+blur(10px);
+
+
+
+box-shadow:
+
+
+0 10px 35px rgba(0,0,0,.3);
+
+
+animation:
+
+quoteAppear 1.5s ease;
+
+
+
+}
+
+
+
+/* Quote Text */
+
+
+.quote-box p{
+
+
+font-size:22px;
+
+
+line-height:1.8;
+
+
+font-style:italic;
+
+
+color:#ffe6ff;
+
+
+text-shadow:
+
+0 0 10px #ff8cff;
+
+
+}
+
+
+
+/* Quote Animation */
+
+
+@keyframes quoteAppear{
+
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0);
+
+}
+
+
+}
+
+
+
+
+/* Unlock Box */
+
+
+.unlock-box{
+
+
+margin-top:60px;
+
+
+padding:35px;
+
+
+border-radius:25px;
+
+
+background:
+
+rgba(255,255,255,.08);
+
+
+backdrop-filter:
+
+blur(15px);
+
+
+
+display:none;
+
+
+box-shadow:
+
+0 0 40px rgba(255,0,255,.3);
+
+
+}
+
+
+
+.unlock-box h2{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:45px;
+
+
+color:#ffd6ff;
+
+
+}
+
+
+
+.unlock-box p{
+
+
+font-size:18px;
+
+
+margin:20px;
+
+
+color:white;
+
+
+}
+
+
+
+#unlockBtn{
+
+
+padding:15px 40px;
+
+
+border:none;
+
+
+border-radius:30px;
+
+
+cursor:pointer;
+
+
+font-size:18px;
+
+
+color:white;
+
+
+background:
+
+linear-gradient(
+45deg,
+#ff00cc,
+#7b2cff
+);
+
+
+box-shadow:
+
+0 0 20px #ff00cc;
+
+
+transition:.4s;
+
+
+}
+
+
+
+#unlockBtn:hover{
+
+
+transform:scale(1.1);
+
+
+box-shadow:
+
+0 0 40px #ff00cc;
+
+
+}
+/* =========================================================
+   PHOTO SLIDESHOW - PART 2A-3
+   Buttons + Hearts + Stars + Progress
+========================================================= */
+
+
+/* Navigation Buttons */
+
+.buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+margin-top:35px;
+
+}
+
+
+
+.nav{
+
+
+padding:15px 35px;
+
+
+border:none;
+
+
+border-radius:40px;
+
+
+font-size:17px;
+
+
+font-weight:600;
+
+
+cursor:pointer;
+
+
+color:white;
+
+
+
+background:
+
+linear-gradient(
+45deg,
+#ff00cc,
+#7b2cff
+);
+
+
+
+box-shadow:
+
+
+0 0 20px rgba(255,0,255,.5);
+
+
+
+transition:.4s;
+
+
+}
+
+
+
+.nav:hover{
+
+
+transform:
+
+translateY(-5px)
+scale(1.05);
+
+
+
+box-shadow:
+
+
+0 0 40px #ff33ff;
+
+
+}
+
+
+
+/* Progress Bar */
+
+
+.progress{
+
+
+width:100%;
+
+
+height:10px;
+
+
+background:
+
+rgba(255,255,255,.2);
+
+
+border-radius:20px;
+
+
+overflow:hidden;
+
+
+margin:30px 0;
+
+
+}
+
+
+
+.progress-bar{
+
+
+height:100%;
+
+
+width:10%;
+
+
+border-radius:20px;
+
+
+background:
+
+
+linear-gradient(
+90deg,
+#ff00cc,
+gold
+);
+
+
+
+box-shadow:
+
+
+0 0 20px pink;
+
+
+
+transition:
+
+width .8s ease;
+
+
+}
+
+
+
+/* Floating Hearts Container */
+
+
+#hearts{
+
+
+position:fixed;
+
+
+bottom:0;
+
+
+left:0;
+
+
+width:100%;
+
+
+height:100%;
+
+
+pointer-events:none;
+
+
+overflow:hidden;
+
+
+z-index:-1;
+
+
+}
+
+
+
+
+.heart{
+
+
+position:absolute;
+
+
+bottom:-50px;
+
+
+font-size:25px;
+
+
+animation:
+
+floatHeart 8s linear infinite;
+
+
+}
+
+
+
+/* Heart Floating */
+
+
+@keyframes floatHeart{
+
+
+0%{
+
+
+transform:
+
+translateY(0)
+rotate(0deg);
+
+
+opacity:1;
+
+
+}
+
+
+
+100%{
+
+
+transform:
+
+translateY(-110vh)
+rotate(360deg);
+
+
+opacity:0;
+
+
+}
+
+
+}
+
+
+
+
+/* Stars Container */
+
+
+#stars{
+
+
+position:fixed;
+
+
+top:0;
+
+
+left:0;
+
+
+width:100%;
+
+
+height:100%;
+
+
+pointer-events:none;
+
+
+z-index:-1;
+
+
+}
+
+
+
+
+.star{
+
+
+position:absolute;
+
+
+width:5px;
+
+
+height:5px;
+
+
+background:white;
+
+
+border-radius:50%;
+
+
+box-shadow:
+
+0 0 15px white;
+
+
+
+animation:
+
+twinkle 2s infinite alternate;
+
+
+}
+
+
+
+
+/* Star Glow */
+
+
+@keyframes twinkle{
+
+
+from{
+
+
+opacity:.3;
+
+
+transform:scale(.7);
+
+
+}
+
+
+
+to{
+
+
+opacity:1;
+
+
+transform:scale(1.5);
+
+
+}
+
+
+}
+
+
+
+/* Music Button Active */
+
+
+.music-active{
+
+
+animation:
+
+musicGlow 1s infinite alternate;
+
+
+}
+
+
+
+@keyframes musicGlow{
+
+
+from{
+
+
+box-shadow:
+
+0 0 15px pink;
+
+
+}
+
+
+
+to{
+
+
+box-shadow:
+
+0 0 45px #ff00ff;
+
+
+}
+
+
+}
+
+
+
+/* Mobile Basic Adjust */
+
+
+@media(max-width:600px){
+
+
+
+.photo-frame{
+
+
+width:280px;
+
+height:280px;
+
+
+}
+
+
+
+.title{
+
+
+font-size:38px;
+
+
+}
+
+
+
+.memory-card{
+
+
+padding:20px;
+
+
+}
+
+
+
+.quote-box p{
+
+
+font-size:17px;
+
+
+}
+
+
+
+.buttons{
+
+
+flex-direction:column;
+
+
+}
+
+
+
+.nav{
+
+
+width:100%;
+
+
+}
+
+
+
+}
+/* =============================================
+   PART 4 PREMIUM EFFECTS
+============================================= */
+
+
+/* Final Unlock Animation */
+
+@keyframes finalShow{
+
+
+from{
+
+opacity:0;
+
+transform:
+
+scale(.5)
+translateY(50px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:
+
+scale(1)
+translateY(0);
+
+}
+
+
+}
+
+
+
+.unlock-box{
+
+
+text-align:center;
+
+}
+
+
+
+/* Confetti */
+
+.confetti{
+
+
+position:fixed;
+
+
+top:-20px;
+
+
+font-size:25px;
+
+
+animation:
+
+fall 5s linear forwards;
+
+
+z-index:999;
+
+
+}
+
+
+
+@keyframes fall{
+
+
+0%{
+
+
+transform:
+
+translateY(0)
+rotate(0deg);
+
+
+opacity:1;
+
+
+}
+
+
+
+100%{
+
+
+transform:
+
+translateY(110vh)
+rotate(720deg);
+
+
+opacity:0;
+
+
+}
+
+
+}

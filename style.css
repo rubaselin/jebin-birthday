@@ -1,0 +1,615 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    width:100%;
+
+    overflow-x:hidden;
+
+    color:white;
+
+    background:
+
+    linear-gradient(
+        rgba(30,0,60,0.75),
+        rgba(80,0,100,0.80)
+    ),
+
+    url("image/pic4.jpeg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+}
+
+
+
+
+/* Welcome Page */
+
+.container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    z-index:10;
+
+}
+
+
+
+
+
+/* Partner Photo */
+
+.photo-box{
+
+    width:250px;
+
+    height:250px;
+
+    padding:10px;
+
+    border-radius:50%;
+
+
+    background:
+
+    linear-gradient(
+        45deg,
+        gold,
+        #ff69b4,
+        purple
+    );
+
+
+    animation:photoGlow 3s infinite;
+
+}
+
+
+
+
+.photo-box img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+}
+
+
+
+
+@keyframes photoGlow{
+
+
+0%{
+
+box-shadow:0 0 20px gold;
+
+}
+
+
+50%{
+
+box-shadow:0 0 60px gold;
+
+}
+
+
+100%{
+
+box-shadow:0 0 20px gold;
+
+}
+
+}
+
+
+
+
+
+/* Text */
+
+
+.welcome{
+
+margin-top:25px;
+
+font-size:28px;
+
+color:#ffd700;
+
+letter-spacing:2px;
+
+animation:textGlow 2s infinite alternate;
+
+}
+
+
+
+@keyframes textGlow{
+
+
+from{
+
+text-shadow:0 0 10px gold;
+
+}
+
+
+to{
+
+text-shadow:0 0 30px white;
+
+}
+
+}
+
+
+
+
+.birthday{
+
+margin-top:20px;
+
+font-size:55px;
+
+text-shadow:0 0 20px gold;
+
+}
+
+
+
+
+.birthday span{
+
+
+display:inline-block;
+
+
+font-family:'Dancing Script',cursive;
+
+
+font-size:85px;
+
+
+font-weight:bold;
+
+
+letter-spacing:3px;
+
+
+color:#ffd700;
+
+
+
+text-shadow:
+
+0 0 10px white,
+
+0 0 25px gold,
+
+0 0 40px orange;
+
+
+animation:nameMove 3s infinite;
+
+
+}
+
+
+
+@keyframes nameMove{
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+}
+
+
+
+
+
+.message{
+
+margin-top:25px;
+
+font-size:22px;
+
+line-height:1.8;
+
+}
+
+
+
+
+/* Button */
+
+
+button{
+
+
+margin-top:30px;
+
+padding:18px 45px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:bold;
+
+color:#5b006e;
+
+
+background:
+
+linear-gradient(
+45deg,
+gold,
+orange
+);
+
+
+box-shadow:0 0 20px gold;
+
+transition:0.4s;
+
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.15);
+
+box-shadow:0 0 40px gold;
+
+}
+
+
+
+
+
+/* Surprise Content Hidden */
+
+
+.surprise-content{
+
+
+display:none;
+
+min-height:100vh;
+
+width:100%;
+
+text-align:center;
+
+padding:50px 20px;
+
+animation:showContent 1.5s ease;
+
+
+}
+
+
+
+
+@keyframes showContent{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+
+/* Music */
+
+
+.music-box{
+
+margin-top:30px;
+
+text-align:center;
+
+}
+
+
+
+.music-box h2,
+.slideshow h2{
+
+color:#ffd700;
+
+font-size:25px;
+
+margin-bottom:20px;
+
+}
+
+
+
+.music-box button{
+
+padding:12px 25px;
+
+margin:5px;
+
+font-size:15px;
+
+}
+
+
+
+
+
+/* Slideshow */
+
+
+.slideshow{
+
+margin-top:50px;
+
+}
+
+
+
+.slideshow img{
+
+
+width:350px;
+
+height:250px;
+
+object-fit:cover;
+
+
+border-radius:20px;
+
+
+border:5px solid gold;
+
+
+box-shadow:0 0 30px gold;
+
+
+animation:photoChange 3s infinite;
+
+
+}
+
+
+
+@keyframes photoChange{
+
+
+0%{
+
+opacity:0.5;
+
+transform:scale(0.95);
+
+}
+
+
+50%{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+
+100%{
+
+opacity:0.5;
+
+transform:scale(0.95);
+
+}
+
+}
+
+
+
+
+
+/* Balloons */
+
+
+.balloons span{
+
+
+position:absolute;
+
+
+top:-100px;
+
+
+font-size:50px;
+
+
+animation:balloonFall 8s linear infinite;
+
+
+}
+
+
+
+
+@keyframes balloonFall{
+
+
+from{
+
+transform:translateY(-100px) rotate(0deg);
+
+opacity:1;
+
+}
+
+
+to{
+
+transform:translateY(100vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+
+
+
+
+/* Hearts */
+
+
+.hearts span{
+
+
+position:absolute;
+
+
+top:-50px;
+
+
+font-size:35px;
+
+
+animation:heartFall 7s linear infinite;
+
+
+}
+
+
+
+
+@keyframes heartFall{
+
+
+from{
+
+transform:translateY(-50px);
+
+opacity:1;
+
+}
+
+
+to{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+}
+
+
+
+
+
+@media(max-width:600px){
+
+
+.photo-box{
+
+width:180px;
+
+height:180px;
+
+}
+
+
+.birthday{
+
+font-size:35px;
+
+}
+
+
+.birthday span{
+
+font-size:55px;
+
+}
+
+
+.message{
+
+font-size:16px;
+
+}
+
+
+.slideshow img{
+
+width:280px;
+
+height:200px;
+
+}
+
+
+}
